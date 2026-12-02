@@ -18,7 +18,7 @@ SEO analyst and builder from Kerala, India. I make websites, web apps, and AI-po
 |---|---|
 | [MakeNest Digital](https://zingi.space) | Web dev & digital marketing agency |
 | [Nest4Living](https://nest4living.com/) | Home and kitchen brand for India |
-| [vadattupara.online](https://vadattupara.online) | Eco-tourism portal — I write here |
+| [vadattupara.online](https://vadattupara.online) | Eco-tourism portal - I write here |
 | Third Eye | Website monitoring tool *(in progress)* |
 | NEST AI | Autonomous AI agent system *(in progress)* |
 
